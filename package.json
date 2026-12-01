@@ -10,17 +10,17 @@
   "author": "Kenji Saito",
   "license": "MIT",
   "devDependencies": {
-    "markdownlint-cli2": "^0.24.1"
+    "markdownlint-cli2": "^0.24.2"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.23.0",
+      "version": "12.25.1",
       "onFail": "download"
     },
     "runtime": {
       "name": "node",
-      "version": "^26.13.1",
+      "version": "^26.14.0",
       "onFail": "download"
     }
   }
