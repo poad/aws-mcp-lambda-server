@@ -11,10 +11,7 @@
     "correctness": "error",
     "suspicious": "warn"
   },
-  "plugins": [
-    "typescript",
-    "promise"
-  ],
+  "plugins": ["typescript", "promise"],
   "jsPlugins": ["oxlint-plugin-awscdk"],
   "rules": {
     "@typescript-eslint/strict-boolean-expressions": "warn",

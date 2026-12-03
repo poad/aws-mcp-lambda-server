@@ -8,7 +8,7 @@ interface WeatherInput {
  * @returns 気象データを JSON 文字列化したテキストコンテンツ配列。
  */
 async function handler(args: WeatherInput): Promise<{
-  content: { type: 'text', text: string }[]
+  content: { type: 'text'; text: string }[];
 }> {
   const { city } = args;
 
@@ -27,7 +27,12 @@ async function handler(args: WeatherInput): Promise<{
     };
   }
 
-  const { geometry: { coordinates: [longitude, latitude] }, properties: { title: name } } = geocodingData[0];
+  const {
+    geometry: {
+      coordinates: [longitude, latitude],
+    },
+    properties: { title: name },
+  } = geocodingData[0];
 
   const forecastUrl = `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,wind_gusts_10m,weather_code`;
   if (!forecastUrl) {
@@ -79,15 +84,15 @@ export default handler;
 
 interface Geocoding {
   geometry: {
-    coordinates: number[],
-    type: string
-  },
-  type: string,
+    coordinates: number[];
+    type: string;
+  };
+  type: string;
   properties: {
-    addressCode: string,
-    title: string,
-    dataSource?: string,
-  }
+    addressCode: string;
+    title: string;
+    dataSource?: string;
+  };
 }
 
 type GeocodingResponse = Geocoding[];
@@ -141,7 +146,9 @@ async function makeNWSRequest<T>(url: string): Promise<T | null> {
   try {
     const response = await fetch(url);
     if (!response.ok) {
-      throw new Error(`HTTP error! status: ${response.status} body: ${await response.text()}`);
+      throw new Error(
+        `HTTP error! status: ${response.status} body: ${await response.text()}`,
+      );
     }
     return (await response.json()) as T;
   } catch (error) {

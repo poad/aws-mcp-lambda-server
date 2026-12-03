@@ -1,9 +1,7 @@
 {
   "app": "npx tsx bin/platform.ts",
   "watch": {
-    "include": [
-      "**"
-    ],
+    "include": ["**"],
     "exclude": [
       "README.md",
       "cdk*.json",
@@ -17,14 +15,8 @@
     ]
   },
   "context": {
-    "clientCallbackUrls": [
-      "http://localhost:3000/callback"
-    ],
-    "autoClientCallbackUrls": [
-      "http://localhost:3000/callback"
-    ],
-    "logoutUrls": [
-      "http://localhost:3000/logout"
-    ]
+    "clientCallbackUrls": ["http://localhost:3000/callback"],
+    "autoClientCallbackUrls": ["http://localhost:3000/callback"],
+    "logoutUrls": ["http://localhost:3000/logout"]
   }
 }

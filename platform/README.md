@@ -7,8 +7,8 @@ AWS Lambda ベースの Model Context Protocol (MCP) Server および、その�
 
 このパッケージは以下の形で利用できます。
 
-* **デプロイ** – Lambda 関数として (`platform/lambda/index.ts`)。
-* **ローカル実行** – 開発・デバッグ用に (`platform/lambda/server.ts`)。
+- **デプロイ** – Lambda 関数として (`platform/lambda/index.ts`)。
+- **ローカル実行** – 開発・デバッグ用に (`platform/lambda/server.ts`)。
 
 両エントリーポイントは同一のコア実装 (`platform/lambda/app.ts`) を共有しています。
 
@@ -41,8 +41,8 @@ platform/
 
 ## Prerequisites
 
-* **Node.js** ≥ 22 (LTS)
-* **pnpm** – 未インストールの場合は `npm i -g pnpm` でインストール
+- **Node.js** ≥ 22 (LTS)
+- **pnpm** – 未インストールの場合は `npm i -g pnpm` でインストール
 
 ---
 
@@ -78,8 +78,8 @@ pnpm --filter platform run dev
 }
 ```
 
-* **デフォルトポート** – `8080`
-* `PORT` 環境変数で上書き可能
+- **デフォルトポート** – `8080`
+- `PORT` 環境変数で上書き可能
 
 サーバ起動時に **ローカル開発モード** であることを示すバナーが表示されます。
 
@@ -131,8 +131,8 @@ flowchart TD
     style AWS fill:#e6f7ff,stroke:#0066cc,stroke-width:1px
 ```
 
-* コア (`app.ts`) はローカルサーバとデプロイされた Lambda ハンドラの間で共有されます。
-* ツールモジュール（例: `WeatherTool.ts`）は `app.ts` からインポートされます。
+- コア (`app.ts`) はローカルサーバとデプロイされた Lambda ハンドラの間で共有されます。
+- ツールモジュール（例: `WeatherTool.ts`）は `app.ts` からインポートされます。
 
 ---
 

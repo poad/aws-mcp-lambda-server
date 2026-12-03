@@ -5,10 +5,5 @@
     "types": ["vitest/globals", "node"],
     "noEmit": false
   },
-  "include": [
-    "**/*.ts",
-    "vitest.config.ts",
-    "__tests__",
-    "eslint.config.ts"
-  ]
+  "include": ["**/*.ts", "vitest.config.ts", "__tests__", "eslint.config.ts"]
 }

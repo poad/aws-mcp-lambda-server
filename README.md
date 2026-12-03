@@ -1,4 +1,4 @@
-# AWS MCP Lambda Server
+# AWS MCP Lambda Server Example
 
 AWS Lambda上で動作するModel Context Protocol (MCP) サーバーの実装です。このプロジェクトは、MCPサーバーをAWSのサーバーレス環境で実行し、Claude DesktopなどのMCPクライアントと連携できるようにします。
 
